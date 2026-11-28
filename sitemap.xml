@@ -1,9 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://kca.gr/</loc>
-    <lastmod>2026-09-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
+<url><loc>https://kca.gr/</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://kca.gr/club.html</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://kca.gr/coaches.html</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://kca.gr/classes.html</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://kca.gr/schedule.html</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://kca.gr/achievements.html</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://kca.gr/gallery.html</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://kca.gr/contact.html</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://kca.gr/privacy.html</loc><lastmod>2026-11-29</lastmod></url>
 </urlset>
