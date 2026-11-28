@@ -1,8 +1,8 @@
 # Konstantinos Koustas
 
-**Applied AI & Digital Product Development | Cultural Technology | AI-assisted software development**
+**E-commerce & Digital Operations | AI Projects**
 
-Based in Athens, Greece. I work in digital operations and develop independent educational and cultural projects. I use AI-assisted development to turn ideas into working applications, with an emphasis on research, product design, testing, accessibility and responsible AI use.
+Based in Athens, Greece. I work in e-commerce and digital operations and develop independent educational and cultural projects alongside my professional work. I am building my skills in applied AI, digital product development and AI engineering through AI-assisted development, research, testing, accessibility and responsible AI use.
 
 ## Selected projects
 
