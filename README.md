@@ -24,13 +24,13 @@ Based in Athens, Greece. I work in e-commerce and digital operations and develop
 
 ## Education
 
-- EITCA Artificial Intelligence Programme — EITCI, 2026
-- Greek Culture — Hellenic Open University, 2017
+- EITCA Artificial Intelligence Programme, EITCI, 2026
+- Greek Culture, Hellenic Open University, 2017
 - Additional training in AI product management, AI-assisted coding and XR for cultural heritage
 
 My projects are built with AI-assisted coding. My focus is on defining requirements, researching and curating content, making product and architecture decisions, testing results and improving the user experience. I continue to develop my independent programming skills.
 
-[LinkedIn](https://www.linkedin.com/in/kostaskoustas/)
+[Portfolio](https://konstantinos-koustas.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/kostaskoustas/)
 
 ---
 
